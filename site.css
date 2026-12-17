@@ -145,3 +145,12 @@ article p,.intro{font-size:1rem}.stores{gap:9px}.stores a{width:51%}.stores a+a{
 .home .hero:before{background-position:24% center;background-image:linear-gradient(90deg,var(--night),#030f1cbe 20%,transparent 55%),url(assets/hero.webp)}
 .home .hero p{max-width:51%}
 }
+
+#kirazen{background:#fff;align-items:center}
+#kirazen h2{display:block;flex:0 0 34%;max-width:358px;margin:0}
+#kirazen h2 a,#kirazen h2 img{display:block;width:100%;height:auto}
+#kirazen p{margin:12px 0 18px}
+#kirazen .status{margin:0}
+@media(max-width:700px){
+ #kirazen h2{width:100%;margin:0 auto 22px}
+}
