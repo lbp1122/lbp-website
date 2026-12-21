@@ -154,3 +154,22 @@ article p,.intro{font-size:1rem}.stores{gap:9px}.stores a{width:51%}.stores a+a{
 @media(max-width:700px){
  #kirazen h2{width:100%;margin:0 auto 22px}
 }
+
+.products .square-app { display: block; }
+.square-app h2 {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 2vw, 20px);
+}
+.square-app .icon {
+  flex: none;
+  width: clamp(60px, 7vw, 92px);
+  height: auto;
+  margin: 0;
+}
+@media (max-width: 700px) {
+  .square-app h2 { font-size: clamp(1.25rem, 6.2vw, 2rem); }
+  .square-app .icon {
+    width: clamp(48px, 15vw, 74px);
+  }
+}
